@@ -1,0 +1,8 @@
+node_modules
+contracts
+packages/protocol/src/abi.ts
+pnpm-lock.yaml
+apps/web/dist
+test-results
+fixtures
+.github/ISSUE_TEMPLATE
