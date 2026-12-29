@@ -1,26 +1,26 @@
 ---
 name: Bug report
-about: Create a report to help us improve
+about: Report a reproducible problem
 title: ''
 labels: bug
-assignees: ''
 ---
 
-**Describe the bug**
-A clear and concise description of what the bug is.
+## Description
 
-**To Reproduce**
-Steps to reproduce the behavior:
-1. Go to '...'
-2. Click on '....'
-3. See error
+Describe the problem and its impact.
 
-**Expected behavior**
-A clear and concise description of what you expected to happen.
+## Reproduction
 
-**Environment**
-- OS: [e.g. macOS 26.4.1, Windows 11, Ubuntu 24.04.4]
-- Version: [e.g. 1.0.0]
+Provide steps to reproduce the problem without including private keys or unrevealed secrets.
 
-**Additional context**
-Add any other context or screenshots here.
+## Expected behavior
+
+Describe the expected result.
+
+## Environment
+
+Include the operating system, browser and project version where relevant.
+
+## Additional context
+
+Add relevant logs or screenshots after removing sensitive information.

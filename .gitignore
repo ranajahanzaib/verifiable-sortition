@@ -85,3 +85,23 @@ __pycache__/
 htmlcov/
 
 PLAN.md
+
+# Foundry outputs
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+cache/
+playwright-report/
+test-results/
+# Generated local deployment from a disposable Anvil chain
+deployments/local/registry.json
+
+# Local credentials and private recovery files
+.env*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*recovery*.json
+*RECOVERY*.json

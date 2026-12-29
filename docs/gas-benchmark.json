@@ -1,0 +1,9 @@
+{
+  "environment": "Anvil, separate transactions, 128 roster / 128 reveals / 32 seats",
+  "create": "5987544",
+  "commitMin": "61347",
+  "commitMax": "61359",
+  "revealMin": "65433",
+  "revealMax": "65433",
+  "finalize": "1773762"
+}

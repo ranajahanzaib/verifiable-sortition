@@ -1,9 +1,5 @@
-Fixes #<issue_number_goes_here>
-
-> It's a good idea to open an issue first for discussion.
-
 **Description**
-A brief summary of what this PR does and why.
+Describe the change and its purpose. Link related issues when applicable.
 
 - [ ] Tests pass
 - [ ] README updated if needed
